@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "short_name": "부산택시",
+  "name": "부산 택시 기사 도우미",
+  "description": "부산 택시 기사님들을 위한 실시간 교통상황, 통행료 경로, 매출 일지 계산기 및 휴게소 LPG 충전소 안내 어플리케이션",
+  "lang": "ko-KR",
+  "start_url": "/",
+  "scope": "/",
+  "background_color": "#020617",
+  "theme_color": "#f59e0b",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "categories": [
+    "utilities",
+    "navigation"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

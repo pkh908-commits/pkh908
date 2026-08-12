@@ -1,0 +1,50 @@
+{
+  "entities": {
+    "daily_logs": {
+      "title": "Daily Revenue Log",
+      "description": "Daily taxi revenue, fuel cost, meal cost, mileage and notes",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "date": { "type": "string" },
+        "cardIncome": { "type": "number" },
+        "cashIncome": { "type": "number" },
+        "appIncome": { "type": "number" },
+        "lpgCost": { "type": "number" },
+        "mealCost": { "type": "number" },
+        "driveKm": { "type": "number" },
+        "tripsCount": { "type": "number" },
+        "memo": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "date", "cardIncome", "cashIncome", "appIncome", "lpgCost", "mealCost", "createdAt"]
+    },
+    "shift_configs": {
+      "title": "Shift Configuration",
+      "description": "User shift work pattern configuration",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "shiftType": { "type": "string" },
+        "groupName": { "type": "string" },
+        "baseOffDate": { "type": "string" },
+        "cycleDays": { "type": "number" }
+      },
+      "required": ["shiftType", "groupName", "baseOffDate", "cycleDays"]
+    },
+    "idea_notes": {
+      "title": "Idea Notes",
+      "description": "App improvements and feature suggestions from driver",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "category": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "title", "content", "category", "status", "createdAt"]
+    }
+  }
+}

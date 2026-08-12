@@ -1,0 +1,6 @@
+{
+  "name": "부산 택시 기사 도우미 (Busan Taxi Suite)",
+  "description": "부산 택시 기사님을 위한 부제/교대일 계산기, 일일 매출·지출 관리장, 부산 주요 통행료 및 요금 산정, 충전소·쉼터 지도 및 AI 운행 도우미",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

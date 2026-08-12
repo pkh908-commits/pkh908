@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko" class="dark" style="background-color: #020617; color-scheme: dark;">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#f59e0b" />
+    <title>부산 택시 기사 도우미</title>
+    <link rel="manifest" href="/manifest.json" />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #020617;
+        color: #f8fafc;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        user-select: none;
+        -webkit-user-select: none;
+        overflow-x: hidden;
+      }
+      @keyframes pulseGlow {
+        0%, 100% { transform: scale(1); opacity: 0.8; }
+        50% { transform: scale(1.08); opacity: 1; box-shadow: 0 0 25px rgba(245, 158, 11, 0.4); }
+      }
+      @keyframes spinSlow {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      .splash-container {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #020617 0%, #0f172a 50%, #1e1b4b 100%);
+        z-index: 9999;
+      }
+      .splash-badge {
+        width: 88px;
+        height: 88px;
+        border-radius: 24px;
+        background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 10px 30px rgba(245, 158, 11, 0.3);
+        animation: pulseGlow 2s infinite ease-in-out;
+        margin-bottom: 20px;
+        position: relative;
+      }
+      .splash-badge-icon {
+        font-size: 44px;
+      }
+      .splash-title {
+        font-size: 22px;
+        font-weight: 900;
+        letter-spacing: -0.5px;
+        color: #ffffff;
+        margin-bottom: 6px;
+      }
+      .splash-subtitle {
+        font-size: 13px;
+        font-weight: 600;
+        color: #f59e0b;
+        letter-spacing: 0.5px;
+        margin-bottom: 30px;
+      }
+      .splash-loader {
+        width: 32px;
+        height: 32px;
+        border: 3px solid rgba(245, 158, 11, 0.2);
+        border-top-color: #f59e0b;
+        border-radius: 50%;
+        animation: spinSlow 0.8s linear infinite;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-950 text-slate-100 antialiased select-none">
+    <div id="root">
+      <div class="splash-container">
+        <div class="splash-badge">
+          <span class="splash-badge-icon">🚕</span>
+        </div>
+        <div class="splash-title">부산 택시 운행 비서</div>
+        <div class="splash-subtitle">안전 운행 & 매출 관리를 시작합니다</div>
+        <div class="splash-loader"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
